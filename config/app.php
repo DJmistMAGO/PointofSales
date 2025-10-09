@@ -65,7 +65,14 @@ return [
     |
     */
 
-    'timezone' => 'UTC',
+    'timezone' => 'Asia/Manila',
+
+    // Custom Settings for POS System
+    'receipt_header' => env('RECEIPT_HEADER', 'Sample Store'),
+    'receipt_footer' => env('RECEIPT_FOOTER', 'Thank you for your purchase!'),
+    'receipt_width' => env('RECEIPT_WIDTH', 80),
+    'receipt_currency' => env('RECEIPT_CURRENCY', '₱'),
+
 
     /*
     |--------------------------------------------------------------------------
